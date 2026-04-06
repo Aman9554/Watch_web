@@ -1,0 +1,63 @@
+.section1 {
+    background: url("/images/section1.png") no-repeat center center/cover;
+    min-height: 90vh;
+    position: relative;
+   
+    padding: 60px 40px;
+    color: #fff;
+  }
+  .section1-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+  }
+  .section1 h1 {
+    font-family: 'Rowdies', sans-serif;
+    font-size: 9rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 800;
+    line-height: 0.9;
+    max-width: 200px;
+    line-height: 180px;
+  }
+  
+  .box-bottom {
+    width: 700px;
+    height: 700px;
+    object-fit: contain;
+    position: absolute;
+    left: 570px;
+  }
+  
+  .section1-right {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-left: 40px;
+  }
+  
+  .feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+  }
+  
+  .feature p {
+    font-size: 1.8rem;
+    font-weight: 500;
+    width: 220px;
+    font-family: 'Poppins', sans-serif;
+    text-align: right;
+    color: rgba(255, 255, 255, 0.85);
+    padding-top: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .feature .line {
+    flex-shrink: 0;
+    width: 180px;  
+    height: 2px;
+    background-color: #d4af37;
+  }
+  
+  
